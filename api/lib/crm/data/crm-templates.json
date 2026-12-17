@@ -1,0 +1,16 @@
+[
+ {"name": "Nowa strona dla firmy – 3 kroki", "shared": true, "langs": ["pl"], "steps": [
+  {"id": "a", "type": "email", "delay": {"n": 0, "unit": "days", "business": true}, "thread": "new", "quote": false, "skip": false, "cond": null, "variants": [
+   {"key": "A", "on": true, "content": {"pl": {"subject": "{{firma}} - strona, która przyprowadza klientów", "body": "{{zwrot|Dzień dobry}},\n\nnazywam się Patryk Sienicki i robię strony internetowe dla firm - z panelem do samodzielnej edycji, szybkie i dobrze widoczne w Google.\n\nZajrzałem na {{www|Waszą stronę}} i widzę kilka rzeczy, które {{warianty|mogłyby przynosić więcej zapytań|da się szybko poprawić|warto odświeżyć}}.\n\nCzy mogę przesłać krótką propozycję z wyceną?\n\nPrzykładowe realizacje: https://sienickiweb.pl/#portfolio\n\n{{podpis}}"}}}]},
+  {"id": "b", "type": "email", "delay": {"n": 3, "unit": "days", "business": true}, "thread": "same", "quote": true, "skip": false, "cond": null, "variants": [
+   {"key": "A", "on": true, "content": {"pl": {"subject": "", "body": "{{zwrot|Dzień dobry}},\n\nwracam krótko do mojej wiadomości poniżej. Czy temat nowej strony jest u Państwa aktualny?\n\nJeśli tak, wystarczy krótka odpowiedź - przygotuję propozycję bez zobowiązań.\n\n{{podpis}}"}}}]},
+  {"id": "c", "type": "email", "delay": {"n": 5, "unit": "days", "business": true}, "thread": "same", "quote": false, "skip": false, "cond": null, "variants": [
+   {"key": "A", "on": true, "content": {"pl": {"subject": "", "body": "{{zwrot|Dzień dobry}},\n\nnie chcę zaśmiecać skrzynki, więc to moja ostatnia wiadomość w tej sprawie. Gdyby w przyszłości temat strony wrócił, proszę po prostu odpisać.\n\n{{podpis}}"}}}]}
+ ]},
+ {"name": "Przypomnienie o wycenie", "shared": false, "langs": ["pl"], "steps": [
+  {"id": "d", "type": "email", "delay": {"n": 0, "unit": "days", "business": true}, "thread": "new", "quote": false, "skip": false, "cond": null, "variants": [
+   {"key": "A", "on": true, "content": {"pl": {"subject": "Wycena strony dla {{firma}}", "body": "{{zwrot|Dzień dobry}},\n\ndziękuję za rozmowę. Zgodnie z ustaleniami przesyłam informację o wycenie strony dla {{firma}}.\n\nW razie pytań jestem do dyspozycji.\n\n{{podpis}}"}}}]},
+  {"id": "e", "type": "email", "delay": {"n": 4, "unit": "days", "business": true}, "thread": "same", "quote": true, "skip": false, "cond": null, "variants": [
+   {"key": "A", "on": true, "content": {"pl": {"subject": "", "body": "{{zwrot|Dzień dobry}},\n\nczy udało się zapoznać z wyceną? Chętnie odpowiem na pytania albo dopasuję zakres.\n\n{{podpis}}"}}}]}
+ ]}
+]
